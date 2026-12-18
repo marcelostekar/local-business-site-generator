@@ -1,0 +1,20 @@
+{
+  "nombre": "Servicio Demo de Plomería",
+  "rubro": "Plomero",
+  "ciudad": "Ciudad Ejemplo",
+  "dominio": "ejemplo-plomero.example",
+  "telefono": "+54 11 5555-0100",
+  "whatsapp": "5491155550100",
+  "color": "#0b5fff",
+  "bajada": "Arreglos de pérdidas, destapaciones e instalaciones. Pedí tu presupuesto sin compromiso.",
+  "zonas": ["Barrio Norte", "Barrio Centro", "Barrio Sur"],
+  "servicios": [
+    {"t": "Pérdidas de agua", "d": "Detección y reparación de pérdidas en cañerías visibles."},
+    {"t": "Destapaciones", "d": "Cocinas, baños y desagües."},
+    {"t": "Instalación de artefactos", "d": "Griferías, termotanques y sanitarios."}
+  ],
+  "faq": [
+    {"p": "¿Dan presupuesto antes de trabajar?", "r": "Sí. Te pasamos el presupuesto por escrito antes de empezar."},
+    {"p": "¿Cómo pido una visita?", "r": "Por teléfono o por WhatsApp, con una foto del problema si podés."}
+  ]
+}
